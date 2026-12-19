@@ -1,0 +1,30 @@
+:root { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1f2937; background: #f4f7f5; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 32px 16px; background-image: linear-gradient(rgba(244, 247, 245, .12), rgba(244, 247, 245, .12)), url("/static/img/mushroom_background.png"); background-position: center; background-size: cover; background-attachment: fixed; }
+.container { width: min(920px, 100%); margin: auto; padding: 32px; background: rgba(255, 255, 255, .94); backdrop-filter: blur(3px); border: 1px solid #dce5df; border-radius: 16px; box-shadow: 0 8px 28px #233b2b12; }
+.eyebrow { margin: 0; color: #28734c; font-size: .82rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+h1 { margin: 8px 0; font-size: clamp(1.8rem, 5vw, 2.5rem); }
+header > p:last-child { color: #58665e; }
+.notice { margin: 24px 0; padding: 14px 16px; border-left: 4px solid #c88822; background: #fff8e9; line-height: 1.5; }
+.field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+label { display: grid; gap: 6px; font-size: .9rem; font-weight: 650; }
+input, select { width: 100%; min-height: 42px; padding: 8px 10px; border: 1px solid #cbd5cf; border-radius: 8px; background: white; font: inherit; }
+input:focus, select:focus { outline: 3px solid #28734c25; border-color: #28734c; }
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 42px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231f2937' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 14px 14px;
+}
+select:invalid { color: #8b929a; }
+select option { color: #1f2937; }
+select option[value=""] { color: #8b929a; }
+button { margin-top: 22px; min-height: 46px; padding: 0 22px; border: 0; border-radius: 8px; color: white; background: #28734c; font: inherit; font-weight: 700; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+.result { margin-top: 20px; padding: 16px; border-radius: 8px; background: #edf7f0; line-height: 1.5; }
+.result.error { background: #fff0ee; color: #872d23; }
+footer { margin-top: 28px; color: #58665e; font-size: .85rem; }
+@media (max-width: 620px) { body { padding: 12px; } .container { padding: 22px 16px; } .field-grid { grid-template-columns: 1fr; } }

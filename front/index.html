@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classificação de cogumelos</title>
+  <link rel="stylesheet" href="/static/styles.css?v=4">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Classificação de cogumelos</h1>
+      <p>Informe as 20 características para obter uma previsão do modelo.</p>
+    </header>
+    <div class="notice" role="note">
+      <strong>Importante:</strong> o conjunto contém exemplos simulados. Esta aplicação é apenas
+      demonstrativa e não deve ser usada para identificar cogumelos reais ou decidir se são seguros para consumo.
+    </div>
+    <form id="prediction-form">
+      <div id="fields" class="field-grid"></div>
+      <button id="submit-button" type="submit">Classificar</button>
+    </form>
+    <section id="result" class="result" aria-live="polite" hidden></section>
+    <footer>Classes do conjunto: <code>e</code> = comestível; <code>p</code> = venenoso ou com comestibilidade desconhecida.</footer>
+  </main>
+  <script src="/static/scripts.js?v=4"></script>
+</body>
+</html>
